@@ -4,8 +4,13 @@
   "version": "v3.19.0",
   "commit_sha": "5a0ccd72a2c265b246094d4b26bb3eac80c6e214",
   "url": "https://github.com/LanceMcCarthy/Action-AzureBlobUpload",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/LanceMcCarthy/Action-AzureBlobUpload/v3.19.0/sha256-4c04bdf7ca91462e8e13f084511dbf93a31a733c770c6ed3f73fff9e2e0d768d.tar.gz",
+    "sha256": "4c04bdf7ca91462e8e13f084511dbf93a31a733c770c6ed3f73fff9e2e0d768d",
+    "size_bytes": 2211973
+  }
 }
